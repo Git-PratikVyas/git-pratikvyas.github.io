@@ -223,6 +223,20 @@
                     </thead>
                     <tbody>
                         <tr>
+                            <td><a href="https://medium.com/@pratik.vyas_10544/part-1-building-a-private-multi-agent-research-assistant-on-dual-rtx-4090s-c4bf956c4ed4?postPublishedType=repub">Building a Private Multi-Agent Research Assistant on Dual RTX 4090s</td>
+                            <td>Cloud prototypes hit three walls fast: 
+1. unreleased docs can't leave the network (data boundaries), 
+2. multi-agent loops multiply API bills (compounding token costs), and 
+3. remote rate limits slow down quick follow-ups.
+➡️ GPU 0 (:8000): Qwen 2.5 32B (AWQ INT4) for synthesis & tool planning
+➡️ GPU 1 (:8001): Llama 3.1 8B for routing & citation checks
+➡️ MCP boundaries: Read-only Qdrant search + non-root read_only FastMCP brief exports
+➡️ LangGraph: SQLite memory with a 1-pass retry cap
+
+👏 Outcomes: Zero recurring API costs, sub-second warm TTFT, ~60% faster document synthesis. 
+                            </td>
+                        </tr>
+                        <tr>
                             <td><a href="https://medium.com/@pratik.vyas_10544/the-ai-money-machine-how-money-flows-who-makes-the-most-and-circular-financing-267eb706431f">The AI Money Machine: How Money Flows, Who Makes the Most, and Circular Financing</td>
                             <td>The AI Money Machine: How Money Flows, Who Makes the Most, Circular Financing and AI bubble</td>
                         </tr>
